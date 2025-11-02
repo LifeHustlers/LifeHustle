@@ -120,3 +120,13 @@ class _MyHomePageState extends State<MyHomePage> {
     );
   }
 }
+import 'package:firebase_core/firebase_core.dart';
+import 'screens/questionnaire_screen.dart';
+
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp();
+  runApp(MaterialApp(
+    home: QuestionnaireScreen(),
+  ));
+}
